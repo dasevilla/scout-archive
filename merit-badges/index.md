@@ -25,7 +25,6 @@ This is an unofficial archive of [Scouts BSA Merit Badges](https://www.scouting.
 ## Test Lab
 
 1. [Auctioneering](auctioneering-merit-badge.md) - [Original](https://www.scouting.org/skills/merit-badges/test-lab/auctioneering/)
-1. [Dance](dance-merit-badge.md) - [Original](https://www.scouting.org/skills/merit-badges/test-lab/dance/)
 1. [Life Skills](life-skills-merit-badge.md) - [Original](https://www.scouting.org/skills/merit-badges/test-lab/life-skills/)
 1. [Physics](physics-merit-badge.md) - [Original](https://www.scouting.org/skills/merit-badges/test-lab/physics/)
 1. [Psychology](psychology-merit-badge.md) - [Original](https://www.scouting.org/skills/merit-badges/test-lab/psychology/)
@@ -72,7 +71,6 @@ This is an unofficial archive of [Scouts BSA Merit Badges](https://www.scouting.
 1. [Crime Prevention](crime-prevention-merit-badge.md) - [Original](https://www.scouting.org/merit-badges/crime-prevention/) - [PDF](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Crime%20Prevention.pdf)
 1. [Cybersecurity](cybersecurity-merit-badge.md) - [Original](https://www.scouting.org/merit-badges/cybersecurity/)
 1. [Cycling](cycling-merit-badge.md) - [Original](https://www.scouting.org/merit-badges/cycling/) - [PDF](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Cycling.pdf) 🦅
-1. [Dance](dance-merit-badge.md) - [Original](https://www.scouting.org/skills/merit-badges/test-lab/dance/)
 1. [Dentistry](dentistry-merit-badge.md) - [Original](https://www.scouting.org/merit-badges/dentistry/) - [PDF](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Dentistry.pdf)
 1. [Digital Technology](digital-technology-merit-badge.md) - [Original](https://www.scouting.org/merit-badges/digital-technology/) - [PDF](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Digital%20Technology.pdf)
 1. [Disabilities Awareness](disabilities-awareness-merit-badge.md) - [Original](https://www.scouting.org/merit-badges/disabilities-awareness/) - [PDF](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Disabilities%20Awareness.pdf)
@@ -184,4 +182,4 @@ This is an unofficial archive of [Scouts BSA Merit Badges](https://www.scouting.
 1. [Wood Carving](wood-carving-merit-badge.md) - [Original](https://www.scouting.org/merit-badges/wood-carving/) - [PDF](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Wood%20Carving.pdf)
 1. [Woodwork](woodwork-merit-badge.md) - [Original](https://www.scouting.org/merit-badges/woodwork/) - [PDF](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Woodwork.pdf)
 
-Generated on 2026-11-15 by [Scouts BSA Merit Badge Archive](https://github.com/dasevilla)
+Generated on 2026-11-29 by [Scouts BSA Merit Badge Archive](https://github.com/dasevilla)

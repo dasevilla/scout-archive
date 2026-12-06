@@ -33,7 +33,7 @@ In learning about astronomy, Scouts study how activities in space affect our own
     **Resources:** [How to Use a Telescope - A Beginner's Guide (video)](https://www.youtube.com/shorts/GGRTwsp0tm4?feature=share), [Telescopes and Binoculars (video)](https://youtu.be/vz3yD9VxWoY?si=rCb5NCft79HdzwbL)
   - (b) Describe the similarities and differences of several types of astronomical telescopes, including at least one that observes light beyond the visible part of the spectrum (i.e., radio, X-ray, ultraviolet, or infrared).
 
-    **Resources:** [Telescopes:  Crash Course in Astronomy (video)](https://youtu.be/mYhy7eaazIk), [Exploring the Universe: Non-Optical Telescopes Unveiled! (video)](https://youtu.be/-acMlVE9u60?si=eWMfU1ICMelBaKEa), [The Basic Telescope Types (video)](https://youtu.be/_v1RWyzQAng?si=YUR2jhjGpQwmznyw), [10 Types of Space Telescopes (video)](https://youtu.be/PA15nmA4zbI)
+    **Resources:** [Telescopes:  Crash Course in Astronomy (video)](https://youtu.be/mYhy7eaazIk), [The Basic Telescope Types (video)](https://youtu.be/_v1RWyzQAng?si=YUR2jhjGpQwmznyw), [10 Types of Space Telescopes (video)](https://youtu.be/PA15nmA4zbI)
   - (c) Explain the purposes of three instruments used with astronomical telescopes.
 
     **Resources:** [10 Types of Space Telescopes (video)](https://youtu.be/PA15nmA4zbI), [Hubble Instruments (website)](https://science.nasa.gov/mission/hubble/observatory/design/instruments/), [What Astronomers Use To Explore the Universe. (video)](https://youtube.com/shorts/Y5lAHoiWGBc)

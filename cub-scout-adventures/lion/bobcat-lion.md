@@ -20,7 +20,7 @@ Get to know the members of your den.
 **Activities:**
 
 - **[Den Doodle Lion](https://www.scouting.org/cub-scout-activities/den-doodle-lion/)** (Indoor, energy 3, supplies 4, prep 4)
-  The den doodle is a craft project that can be used to track attendance, reward good behavior, and completion of requirements.
+  The den doodle is a craft project that can be used to track attendance, reward good behavior, and completion of requirements…
 - **[Den Flag Lion](https://www.scouting.org/cub-scout-activities/den-flag-lion/)** (Indoor, energy 2, supplies 4, prep 4)
   A den flag is a craft that can bring your den together by getting to know everyone’s name and having a symbol that everyone has a part in making.
 - **[Hand Puppet Introductions](https://www.scouting.org/cub-scout-activities/hand-puppet-introductions/)** (Indoor, energy 2, supplies 2, prep 2)

@@ -45,7 +45,5 @@ The history of music is rich and exciting. Through the ages, new music has been 
 - [Music merit badge page](https://www.scouting.org/merit-badges/music/)
 - [Music merit badge PDF](https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Music%20Bugling.pdf) ([local copy](files/music-merit-badge.pdf))
 - [Music merit badge pamphlet](https://www.scoutshop.org/music-and-bugling-merit-badge-pamphlet-650736.html)
-- [Music merit badge workbook PDF](http://usscouts.org/mb/worksheets/Music.pdf)
-- [Music merit badge workbook DOCX](http://usscouts.org/mb/worksheets/Music.docx)
 
 Note: This is an unofficial archive of Scouts BSA Merit Badges that was automatically extracted from the Scouting America website and may contain errors.
